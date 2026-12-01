@@ -12,15 +12,13 @@
 class Solution {
 public:
     int maxDepth(TreeNode* root) {
-        int ans ; 
         if (root == NULL ){
-            return 0 ; 
-        }
+            return 0 ;
+        } 
 
-        int hleft = maxDepth(root->left);  
-        int hright = maxDepth(root->right); 
+        int lh = maxDepth(root->left);
+        int rh = maxDepth(root->right);
 
-        ans = max(hleft , hright) + 1 ;
-        return ans ;  
+        return max(lh,rh) + 1 ; 
     }
 };
